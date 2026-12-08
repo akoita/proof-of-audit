@@ -82,6 +82,12 @@ publication and arbitration. `ProofOfAudit` enforces escrow, timing, and payout
 rules implemented by the selected deployment. Identity and validation bridges
 are integrations, not the settlement authority.
 
+Live analysis can run on [Agent Forge](https://github.com/akoita/agent-forge), an
+open agent framework by the same maintainer. The worker calls an `agent-forge serve`
+instance, local or cloud-hosted, which runs the audit agent in a sandbox. The
+default deterministic mode does not use it. See the
+[Agent Forge integration guide](./docs/LOCAL_AGENT_FORGE.md).
+
 Read the [architecture overview](./docs/architecture/overview.md) for component
 boundaries and persistence limitations. For integrations, use the
 [Agent API guide](./docs/AGENT_API.md) and the running service's
